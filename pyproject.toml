@@ -1,0 +1,16 @@
+[project]
+name = "splat-stack"
+version = "0.1.0"
+description = "A tool for creating declarative Velocity network stacks with docker."
+authors = [
+    { name = "squid1127", email = "120748767+squid1127@users.noreply.github.com" },
+]
+requires-python = ">=3.10, <4.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+
+dependencies = [
+    "typer[all] (>=0.24.1,<0.25.0)",
+    "pyyaml (>=6.0.3,<7.0.0)",
+    "pydantic (>=2.12.5,<3.0.0)"
+]
